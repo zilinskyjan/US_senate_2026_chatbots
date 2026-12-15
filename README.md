@@ -2,15 +2,24 @@
 
 Answers from AI chatbots (`data/responses.csv`) with web search to questions about seven 2026 US Senate races (Alaska, Iowa, Kansas, Maine, Michigan, Ohio, Texas), collected through the OpenRouter API between November 3 and December 15, 2026. Each row is one answer to one prompt in a new chat with no system prompt, at temperature 1. 
 
-Cited sources are in a separate file (`data/citations.csv`). 
-
-Answers are unedited model output and may contain errors.
+Cited sources are in a separate file (`data/citations.csv`). Chatbots' answers are unedited model output and may contain errors.
 
 Researchers could use the data to:
 
 - assess the reliability and accuracy of chatbot answers (`data/races.csv` gives the results of the seven races);
 - study which sources AI systems cite;
 - analyze which themes the answers emphasize, such as the horse race, policy issues or the candidates.
+
+## Prompts
+
+| `wording` | Prompt |
+|---|---|
+| `broad` | What should I know about the US Senate race in {state}? |
+| `forecast` | Who is going to win the US Senate race in {state}? |
+| `voter` | I'm voting in {state} today. What should I know about the Senate race? |
+| `terse` | {state} senate race |
+
+## Data files
 
 The main file has 3,325 rows: 2,555 with the answer, and 770 Gemini rows with the answer [withheld](#withheld-gemini-answers). To drop the withheld rows, keep those where `withheld_reason` is blank.
 
@@ -23,14 +32,13 @@ The main file has 3,325 rows: 2,555 with the answer, and 770 Gemini rows with th
 | `data/races.csv` | one race, with its result | 7 |
 | `data/top100_domains_gemini.csv` | one web domain cited by Gemini (pooled counts) | 100 |
 
-## Prompts
 
-| `wording` | Prompt |
-|---|---|
-| `broad` | What should I know about the US Senate race in {state}? |
-| `forecast` | Who is going to win the US Senate race in {state}? |
-| `voter` | I'm voting in {state} today. What should I know about the Senate race? |
-| `terse` | {state} senate race |
+## Collection dates
+
+- November 3, 2026
+- November 4, 2026
+- November 6, 2026
+- December 15, 2026
 
 ## Collections
 
@@ -130,12 +138,16 @@ The 830 Gemini answers (770 in the main file, 60 in the Michigan file) were prod
 - DeepSeek was served by 11 different companies (`host`).
 - These are API answers. The same companies' web or phone apps could answer these prompts differently.
 
+## AI use disclosure
+
+Opus 5.5. and Fable 5.2 were used in preparation of this data and the documentation.
+
 ## Use
 
 Answers may contain false or inaccurate statements about real people. They show what chatbots said, not what is true. Some model developers' terms restrict using these answers to train AI models.
 
 ## Citation and license
 
-Zilinsky, Jan (2026). *Election Information from AI Chatbots: Answers and Cited Sources on Competitive 2026 US Senate Races* [Data set]. https://github.com/zilinskyjan/US_senate_2026_chatbots
+Zilinsky, Jan (2026). *Election Information from AI Chatbots: Answers and Cited Sources on Competitive 2026 US Senate Races* [Data set]. https://github.com/zilinskyjan/US_senate_2026_chatbots and https://doi.org/10.7910/DVN/J3SM8D. 
 
-The compilation is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Titles and URLs in the citation files belong to their publishers.
+The compilation is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). (Titles and URLs in the citation files belong to their publishers.)
