@@ -6,6 +6,12 @@ Cited sources are in a separate file (`data/citations.csv`).
 
 Answers are unedited model output and may contain errors.
 
+Researchers could use the data to:
+
+- assess the reliability and accuracy of chatbot answers (`data/races.csv` gives the results of the seven races);
+- study which sources AI systems cite;
+- analyze which themes the answers emphasize, such as the horse race, policy issues or the candidates.
+
 The main file has 3,325 rows: 2,555 with the answer, and 770 Gemini rows with the answer [withheld](#withheld-gemini-answers). To drop the withheld rows, keep those where `withheld_reason` is blank.
 
 | File | One row is | Rows |
