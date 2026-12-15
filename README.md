@@ -35,6 +35,7 @@ The main file has 3,325 rows: 2,555 with the answer, and 770 Gemini rows with th
 
 ## Collection dates
 
+- November 2, 2026 (Michigan only)
 - November 3, 2026
 - November 4, 2026
 - November 6, 2026
@@ -140,7 +141,7 @@ The 830 Gemini answers (770 in the main file, 60 in the Michigan file) were prod
 
 ## AI use disclosure
 
-Opus 5.5. and Fable 5.2 were used in preparation of this data and the documentation.
+Opus 5.5 and Fable 5.2 were used in preparation of this data and the documentation.
 
 ## Use
 
@@ -148,6 +149,6 @@ Answers may contain false or inaccurate statements about real people. They show 
 
 ## Citation and license
 
-Zilinsky, Jan (2026). *Election Information from AI Chatbots: Answers and Cited Sources on Competitive 2026 US Senate Races* [Data set]. https://github.com/zilinskyjan/US_senate_2026_chatbots and https://doi.org/10.7910/DVN/J3SM8D. 
+Zilinsky, Jan (2026). *Election Information from AI Chatbots: Answers and Cited Sources on Competitive 2026 US Senate Races* [Data set], https://github.com/zilinskyjan/US_senate_2026_chatbots and https://doi.org/10.7910/DVN/J3SM8D.
 
 The compilation is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). (Titles and URLs in the citation files belong to their publishers.)
