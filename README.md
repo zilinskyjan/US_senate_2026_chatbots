@@ -1,4 +1,4 @@
-# Election Information from AI Chatbots: Answers and Cited Sources on Competitive 2026 US Senate Races
+# Election Information from AI Chatbots: Answers and Cited Sources about Competitive 2026 US Senate Races
 
 Answers from AI chatbots (`data/responses.csv`) with web search to questions about seven 2026 US Senate races (Alaska, Iowa, Kansas, Maine, Michigan, Ohio, Texas), collected through the OpenRouter API between November 3 and December 15, 2026. Each row is one answer to one prompt in a new chat with no system prompt, at temperature 1. 
 
@@ -149,6 +149,6 @@ Answers may contain false or inaccurate statements about real people. They show 
 
 ## Citation and license
 
-Zilinsky, Jan (2026). *Election Information from AI Chatbots: Answers and Cited Sources on Competitive 2026 US Senate Races* [Data set], https://github.com/zilinskyjan/US_senate_2026_chatbots and https://doi.org/10.7910/DVN/J3SM8D.
+Zilinsky, Jan (2026). *Election Information from AI Chatbots: Answers and Cited Sources about Competitive 2026 US Senate Races* [Data set], https://github.com/zilinskyjan/US_senate_2026_chatbots and https://doi.org/10.7910/DVN/J3SM8D.
 
 The compilation is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). (Titles and URLs in the citation files belong to their publishers.)
